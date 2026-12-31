@@ -1,0 +1,6 @@
+{
+  "name": "PENALARAN UMUM GACOR MISTER JONAS 2",
+  "description": "Aplikasi web interaktif latihan intensif dan try out Penalaran Umum UTBK-SNBT 2027 dengan 30 soal original, estimasi skor IRT 2PL, pembahasan dua mode, dan narator suara.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
